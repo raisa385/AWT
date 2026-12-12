@@ -1,11 +1,14 @@
-import './App.css'
+import './index.css'
 import { students } from './data'
 import StudentCard from './components/StudentCard'
+import DashboardHeader from './components/DashboardHeader'
 
 function App() {
   return(
     <div>
-      <h1>Student Dashboard</h1>
+      <div>
+        <DashboardHeader></DashboardHeader>
+      </div>
 
       {students.map((student)=>(
         <StudentCard key={student.id} student={student} />
