@@ -5,8 +5,9 @@ interface StatBadgeProp{
 
 export default function StatBadge({label,value}:StatBadgeProp){
     return(
-        <div>
-            <strong>{label}:</strong><span>{value}</span>
+        <div className="stat-badge">
+            <span className="stat-label">{label}:</span>
+            <span className="stat-value">{value}</span>
         </div>
     )
 }

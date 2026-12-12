@@ -5,6 +5,6 @@ interface CourseTagProp{
 
 export default function CourseTag({name,color}:CourseTagProp){
     return(
-        <span color={color}>{name}</span>
+        <span className="course-tag" style={{borderColor:color, color:color}}>{name}</span>
     )
 }

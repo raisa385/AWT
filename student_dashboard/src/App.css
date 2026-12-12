@@ -1,1 +1,104 @@
+.app-container{
+    max-width:1000px;
+    margin:0 auto;
+}
+
+.dashboard-header{
+    background-color: var(--header);
+    color:white;
+    padding:var(--space-M);
+    border-radius:8px;
+    margin-bottom:var(--space-M);
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:var(--space-S);
+}
+
+.header-title{
+    font-size: var(--font-S);
+}
+.header-tagline{
+    font-size: var(--font-S);
+}
+.header-nav{
+    display:flex;
+    gap:var(--space-M);
+}
+
+.header-nav a{
+    color:blue;
+    font-size: var(--font-S);
+}
+.header-nav a:hover{
+    color:rgb(221, 0, 255);
+    font-size: var(--font-S);
+}
+
+.card{
+    display:grid;
+    gap:var(--space-M);
+}
+
+.student-card{
+    background-color: var(--card-bg);
+    padding:var(--space-M);
+    border-radius:8px;
+    box-shadow:0 2px 5px rgb(157, 157, 157);
+    display:flex;
+    flex-direction: column;
+    gap:var(--space-S);
+}
+
+.card-header{
+    display:flex;
+    align-items:center;
+    gap:var(--space-S);
+}
+.avatar{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.student-id{
+    font-size: var(--font-S);
+    color:rgb(14, 23, 57);
+}
+.student-stat{
+    display:flex;
+    flex-wrap:wrap;
+    gap:var(--space-S);
+}
+.stat-badge{
+    background-color: var(--card-bg);
+    padding:0.3rem 0.6rem;
+    font-size: var(--font-S);
+}
+.stat-label{
+    font-weight:bold;
+    color:black;
+    margin-right:4px;
+}
+.stat-value{
+    color:rgb(14, 23, 57);
+}
+.course-list{
+    display:flex;
+    flex-wrap: wrap;
+    gap:var(--space-S);
+}
+.course-tag{
+    font-size:var(--font-S);
+    padding: 0.2rem 0.6rem;
+    border:1px solid;
+    border-radius:999px;
+}
+.stat-section{
+    display:flex;
+    gap:var(--space-M);
+    margin-bottom: var(--space-M);
+}
 
