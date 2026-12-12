@@ -7,6 +7,7 @@ export const students: Student[]=[
         avatar: "https://placehold.co/50x50/png",
         major: "Robotics",
         gpa: 3.79,
+        courses:[{name:'EC1', color:'orange'}]
     },
     {
         id:"34567",
@@ -14,6 +15,7 @@ export const students: Student[]=[
         avatar: "https://placehold.co/50x50/png",
         major: "Software Engineering",
         gpa: 3.79,
+        courses:[{name:'AWT', color:'blue'}]
     },
     {
         id:"35692",
@@ -21,6 +23,7 @@ export const students: Student[]=[
         avatar: "https://placehold.co/50x50/png",
         major: "Cybersecurity",
         gpa: 3.79,
+        courses:[{name:'Algorithms', color:'green'}]
     },
     {
         id:"22339",
@@ -28,5 +31,6 @@ export const students: Student[]=[
         avatar: "https://placehold.co/50x50/png",
         major: "Software Engineering",
         gpa: 3.79,
+        courses:[{name:'SADP', color:'purple'}]
     }
 ]

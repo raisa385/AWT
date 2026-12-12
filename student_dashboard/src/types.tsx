@@ -1,4 +1,7 @@
-
+export interface Course{
+    name:string;
+    color:string;
+}
 
 export interface Student{
     id:string;
@@ -6,4 +9,6 @@ export interface Student{
     avatar:string; //assuming file path to profile pic?
     gpa:number;
     major:string;
+    courses: Course[];
 }
+
