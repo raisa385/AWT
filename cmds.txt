@@ -11,3 +11,8 @@ npm i @nestjs/platform-express multer
 npm i -D @types/multer @types/express
 npm i @nestjs/typeorm typeorm pg
 npm i @nestjs/mapped-types
+
+
+
+REACT:
+npm create vite@latest react_sample --template react-ts
